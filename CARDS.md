@@ -9,17 +9,17 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Great Pylon of the Rising Sun](print/saffron/a11569e7-b564-4d3e-9292-ef80a2c6a893.webp) | The Empire | City | — | wall 6 | uncommon |
 | [The Pharaoh's Needle](print/saffron/5ea72a1e-7b38-4835-8360-87c0d25f75eb.webp) | The Empire | City | — | wall 6 | uncommon |
 | [The Seat of the Vizier](print/saffron/c90d0128-c2ea-4bd8-952e-22027254a353.webp) | The Empire | City | — | wall 6 | uncommon |
-| [Doorsworn Guard](print/saffron/9bba46d9-6bda-4dc7-a5c0-613a496dcb63.webp) | The Empire | Creature — Soldier | 3 | 1/3 | common |
-| [Falcon of the Morning](print/saffron/1366a050-7ae4-43af-8e5b-734f5172f239.webp) | The Empire | Creature — Bird | 4 | 3/2 | uncommon |
+| [Doorsworn Guard](print/saffron/9bba46d9-6bda-4dc7-a5c0-613a496dcb63.webp) | The Empire | Creature — Soldier | 2 | 1/2 | common |
+| [Falcon of the Morning](print/saffron/1366a050-7ae4-43af-8e5b-734f5172f239.webp) | The Empire | Creature — Bird | 3 | 2/2 | uncommon |
 | [Keeper of the Seal](print/saffron/630158c2-db00-4a52-8dcc-1bebf444dbb4.webp) | The Empire | Creature — Human | 1 | 1/1 | common |
-| [The Nilometer Keeper](print/saffron/34faf9dd-112d-47de-96d5-cf00c47ac8dd.webp) | The Empire | Creature — Human | 4 | 2/4 | rare |
-| [The Overseer of the Works](print/saffron/0dee61b7-42ad-4657-98ea-6c74702d4777.webp) | The Empire | Creature — Human | 3 | 2/3 | uncommon |
-| [The Owl of the Great Library](print/saffron/3f98299d-dbb1-45ae-8f01-3d959149f5df.webp) | The Empire | Creature — Bird | 3 | 1/3 | uncommon |
+| [The Nilometer Keeper](print/saffron/34faf9dd-112d-47de-96d5-cf00c47ac8dd.webp) | The Empire | Creature — Human | 3 | 2/3 | rare |
+| [The Overseer of the Works](print/saffron/0dee61b7-42ad-4657-98ea-6c74702d4777.webp) | The Empire | Creature — Human | 2 | 2/2 | uncommon |
+| [The Owl of the Great Library](print/saffron/3f98299d-dbb1-45ae-8f01-3d959149f5df.webp) | The Empire | Creature — Bird | 2 | 1/2 | uncommon |
 | [The Papyrus Clerk](print/saffron/a9e6ef49-f490-4039-a5cf-3aa5c8ba0662.webp) | The Empire | Creature — Human | 2 | 1/2 | common |
-| [The Pharaoh Ascendant](print/saffron/458728ce-3bcf-48a4-894f-9434275178a3.webp) | The Empire | Creature — Pharaoh | 5 | 4/4 | rare |
+| [The Pharaoh Ascendant](print/saffron/458728ce-3bcf-48a4-894f-9434275178a3.webp) | The Empire | Creature — Pharaoh | 4 | 3/3 | rare |
 | [The Scribe of the Great House](print/saffron/359901c8-f4f7-4505-8709-fd85f6580486.webp) | The Empire | Creature — Human | 2 | 1/2 | common |
-| [The Serpent Gate](print/saffron/3f5534a8-8566-4469-a064-2f79d02c6014.webp) | The Empire | Creature — Idol | 4 | 3/4 | uncommon |
-| [The Sphinx of the Twin Horizons](print/saffron/16cb0bdb-3ab0-4b46-99b6-a2afb220ed07.webp) | The Empire | Creature — Sphinx | 6 | 5/6 | rare |
+| [The Serpent Gate](print/saffron/3f5534a8-8566-4469-a064-2f79d02c6014.webp) | The Empire | Creature — Idol | 3 | 2/4 | uncommon |
+| [The Sphinx of the Twin Horizons](print/saffron/16cb0bdb-3ab0-4b46-99b6-a2afb220ed07.webp) | The Empire | Creature — Sphinx | 5 | 3/4 | rare |
 | [The Star-Priest of Iunu](print/saffron/95d1ef53-2b2d-49a4-bfd1-db2dce20cbe1.webp) | The Empire | Creature — Human | 3 | 1/3 | uncommon |
 | [The Vizier of the Two Lands](print/saffron/e1954798-e724-4315-a073-ff4aa7295893.webp) | The Empire | Creature — Human | 5 | 2/3 | rare |
 | [The Decree of Conscription](print/saffron/ddf58c6d-95a9-4dc0-b4f5-5e518ac57e3b.webp) | The Empire | Spell — Legendary Effect | 4 | — | rare |
@@ -31,18 +31,18 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Weighed and Wanting](print/saffron/013cfb7e-8125-4d06-94b0-1a30db6a1428.webp) | The Empire | Event | 3 | — | uncommon |
 | [The Ankh of the Morning](print/saffron/8c4e1437-2899-4903-9f08-dc5d19800f9f.webp) | The Empire | Enchantment | 3 | — | uncommon |
 | [The Moving Camp](print/saffron/b7f4a6a8-5e3a-48ca-b109-c80b28dc6918.webp) | Red Banner | City | — | wall 5 | uncommon |
-| [Bow Rider](print/saffron/cc1ef4b8-eacd-46a5-b8e6-cca72ceab12b.webp) | Red Banner | Creature — Human | 3 | 2/2 | uncommon |
-| [Champion of the Desert](print/saffron/f0357718-0074-480d-b4ed-8015bc1a10b6.webp) | Red Banner | Creature — Champion | 4 | 3/3 | rare |
-| [Chariot Vanguard](print/saffron/9a1aa19f-f95e-4920-8cec-3439d6b6705c.webp) | Red Banner | Creature — Human | 3 | 3/2 | uncommon |
+| [Bow Rider](print/saffron/cc1ef4b8-eacd-46a5-b8e6-cca72ceab12b.webp) | Red Banner | Creature — Human | 2 | 1/2 | uncommon |
+| [Champion of the Desert](print/saffron/f0357718-0074-480d-b4ed-8015bc1a10b6.webp) | Red Banner | Creature — Champion | 3 | 2/3 | rare |
+| [Chariot Vanguard](print/saffron/9a1aa19f-f95e-4920-8cec-3439d6b6705c.webp) | Red Banner | Creature — Human | 2 | 2/2 | uncommon |
 | [Dune Raider](print/saffron/bc006f06-1cd5-4e9e-b154-df1804bc21b5.webp) | Red Banner | Creature — Human | 2 | 2/1 | common |
-| [The Camel Raider](print/saffron/3a3c9a13-c4dc-4305-8a50-8d7ca10d45ae.webp) | Red Banner | Creature — Camel | 4 | 2/3 | uncommon |
-| [The Drillmaster of the Red Banner](print/saffron/b177ea9f-1956-429e-9537-7d50a44e2757.webp) | Red Banner | Creature — Human | 3 | 2/3 | uncommon |
+| [The Camel Raider](print/saffron/3a3c9a13-c4dc-4305-8a50-8d7ca10d45ae.webp) | Red Banner | Creature — Camel | 3 | 2/2 | uncommon |
+| [The Drillmaster of the Red Banner](print/saffron/b177ea9f-1956-429e-9537-7d50a44e2757.webp) | Red Banner | Creature — Human | 2 | 2/2 | uncommon |
 | [The Dune Wolf](print/saffron/2d345c79-7fe9-4b4c-ac5b-ceba6d1e6907.webp) | Red Banner | Creature — Jackal | 3 | 2/2 | uncommon |
 | [The Fire Carrier](print/saffron/75cc9e74-2f2c-4857-8d80-26a891e1287d.webp) | Red Banner | Creature — Human | 1 | 1/1 | common |
 | [The Raider's Tithe](print/saffron/f99bbb37-75ac-469b-a3ea-dde3bfdee640.webp) | Red Banner | Creature — Human | 3 | 2/2 | uncommon |
 | [The Scout of the Salt Pass](print/saffron/38b36fad-52f7-49e4-a94c-04dade33e844.webp) | Red Banner | Creature — Human | 3 | 1/2 | common |
-| [The Scythed Chariot](print/saffron/025da275-44c7-48f3-bdd4-15b3cab6e631.webp) | Red Banner | Creature — Chariot | 6 | 3/4 | rare |
-| [The Veterans of the Dunes](print/saffron/4d3068ae-cae9-4ff6-85b1-54d77638fce8.webp) | Red Banner | Creature — Human | 4 | 3/4 | rare |
+| [The Scythed Chariot](print/saffron/025da275-44c7-48f3-bdd4-15b3cab6e631.webp) | Red Banner | Creature — Chariot | 5 | 3/3 | rare |
+| [The Veterans of the Dunes](print/saffron/4d3068ae-cae9-4ff6-85b1-54d77638fce8.webp) | Red Banner | Creature — Human | 3 | 2/3 | rare |
 | [Kiln's Reply](print/saffron/d9a08959-4adb-481d-a7d5-7bb6f4911c12.webp) | Red Banner | Event | 5 | — | uncommon |
 | [Night Ambush](print/saffron/3d15c8ba-b306-4dbd-b65f-687cb730d255.webp) | Red Banner | Event | 3 | — | common |
 | [Searing Verdict of Ra](print/saffron/e13edea4-41b6-4e69-b8d7-943bcf8911a3.webp) | Red Banner | Event | 4 | — | uncommon |
@@ -54,28 +54,28 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Flood Registers](print/saffron/6cf79beb-1433-4f0e-9b8e-d2946a334d28.webp) | Gaian | City | — | wall 5 | uncommon |
 | [The Oasis of the Salt Road](print/saffron/d4a543e0-d954-40aa-ae46-152817c00069.webp) | Gaian | City | — | wall 5 | uncommon |
 | [Caravan Master](print/saffron/69e4c2d6-9a98-48d6-b691-1c36e7830cb3.webp) | Gaian | Creature — Human | 3 | 2/3 | uncommon |
-| [Crocodile of the Fire Ring](print/saffron/8aea766c-8eb4-42eb-8f88-26094cf00373.webp) | Gaian | Creature — Crocodile | 5 | 4/4 | uncommon |
+| [Crocodile of the Fire Ring](print/saffron/8aea766c-8eb4-42eb-8f88-26094cf00373.webp) | Gaian | Creature — Crocodile | 4 | 3/3 | uncommon |
 | [Ibis Flock](print/saffron/335e0f78-b56f-4629-bbb7-6533fbd30b27.webp) | Gaian | Creature — Bird | 1 | 1/1 | common |
-| [Nilotic Crocodile](print/saffron/ba0df579-dccd-477c-8c9d-6555ef3b06bd.webp) | Gaian | Creature — Crocodile | 4 | 3/3 | uncommon |
-| [The Barque Falcon](print/saffron/c4f53806-85f3-4e5f-bc26-5ad38c5504fd.webp) | Gaian | Creature — Bird | 4 | 2/3 | uncommon |
+| [Nilotic Crocodile](print/saffron/ba0df579-dccd-477c-8c9d-6555ef3b06bd.webp) | Gaian | Creature — Crocodile | 3 | 2/3 | uncommon |
+| [The Barque Falcon](print/saffron/c4f53806-85f3-4e5f-bc26-5ad38c5504fd.webp) | Gaian | Creature — Bird | 3 | 2/2 | uncommon |
 | [The Coin Nomad](print/saffron/958cc2cb-4aa0-464c-891d-805c89bb2525.webp) | Gaian | Creature — Human | 4 | 1/1 | rare |
-| [The Dawn Heron](print/saffron/0a40d4ac-c548-4cde-878e-24f3368e3f7b.webp) | Gaian | Creature — Bird | 4 | 3/3 | rare |
-| [The Elephant of the Reeds](print/saffron/c74f314a-0016-46d5-babc-6625cdf97341.webp) | Gaian | Creature — Elephant | 5 | 3/5 | uncommon |
+| [The Dawn Heron](print/saffron/0a40d4ac-c548-4cde-878e-24f3368e3f7b.webp) | Gaian | Creature — Bird | 3 | 2/3 | rare |
+| [The Elephant of the Reeds](print/saffron/c74f314a-0016-46d5-babc-6625cdf97341.webp) | Gaian | Creature — Elephant | 4 | 3/3 | uncommon |
 | [The Frog of the Inundation](print/saffron/31c08ada-d985-4550-bd80-283988e9fd58.webp) | Gaian | Creature — Frog | 3 | 1/3 | uncommon |
-| [The Garlanded Heifer](print/saffron/a7b705e3-cd0b-41ed-ad3b-10692cc3480d.webp) | Gaian | Creature — Cow | 4 | 2/5 | uncommon |
+| [The Garlanded Heifer](print/saffron/a7b705e3-cd0b-41ed-ad3b-10692cc3480d.webp) | Gaian | Creature — Cow | 3 | 2/3 | uncommon |
 | [The Gazelle of the Oasis Gate](print/saffron/9bd72c62-a9da-4b60-bba5-1980347247d8.webp) | Gaian | Creature — Gazelle | 2 | 2/1 | common |
-| [The Ibis of the Closed Scroll](print/saffron/d28fcf2f-b6a8-436c-8084-bf7e89e8b663.webp) | Gaian | Creature — Bird | 3 | 1/3 | uncommon |
+| [The Ibis of the Closed Scroll](print/saffron/d28fcf2f-b6a8-436c-8084-bf7e89e8b663.webp) | Gaian | Creature — Bird | 2 | 1/2 | uncommon |
 | [The Keeper of the Flood Stores](print/saffron/ed82256a-5b04-4456-befc-249006f140db.webp) | Gaian | Creature — Human | 2 | 1/2 | common |
-| [The Ox of the Black Land](print/saffron/32656f82-f485-4b08-a4a6-c56d68bdf9ab.webp) | Gaian | Creature — Ox | 4 | 1/5 | common |
-| [The Pool Lion](print/saffron/34ff1a4d-d8e9-4e1a-a4d3-fe0d36e810bf.webp) | Gaian | Creature — Lion | 3 | 2/2 | common |
-| [The River Horse](print/saffron/0b2b4f95-63a3-4a94-8f1c-559bfb507445.webp) | Gaian | Creature — Hippo | 4 | 2/6 | uncommon |
-| [The Scorpion of the Red Wastes](print/saffron/b07eac3f-d31e-4a8a-87cd-2060d11ead85.webp) | Gaian | Creature — Scorpion | 4 | 2/4 | uncommon |
+| [The Ox of the Black Land](print/saffron/32656f82-f485-4b08-a4a6-c56d68bdf9ab.webp) | Gaian | Creature — Ox | 3 | 1/3 | common |
+| [The Pool Lion](print/saffron/34ff1a4d-d8e9-4e1a-a4d3-fe0d36e810bf.webp) | Gaian | Creature — Lion | 2 | 1/2 | common |
+| [The River Horse](print/saffron/0b2b4f95-63a3-4a94-8f1c-559bfb507445.webp) | Gaian | Creature — Hippo | 3 | 2/3 | uncommon |
+| [The Scorpion of the Red Wastes](print/saffron/b07eac3f-d31e-4a8a-87cd-2060d11ead85.webp) | Gaian | Creature — Scorpion | 3 | 2/3 | uncommon |
 | [The Serpent of the Glowing Deep](print/saffron/100099f7-ed28-4956-981d-bb40147786ab.webp) | Gaian | Creature — River Serpent | 1 | 1/1 | uncommon |
-| [The Serpopard Twins](print/saffron/0ea450fa-e72d-49d5-9ec0-149406c890b4.webp) | Gaian | Creature — Serpopard | 4 | 2/3 | uncommon |
-| [The Sun-Roller](print/saffron/22ab669e-b0af-4f27-912f-a14528492a9a.webp) | Gaian | Creature — Scarab | 3 | 1/3 | uncommon |
-| [The Vulture Mother](print/saffron/90ee575c-f335-40b1-8d27-19c39c1cafd7.webp) | Gaian | Creature — Bird | 4 | 2/3 | uncommon |
-| [The Watchful Hippo](print/saffron/04eace0e-da60-42e2-aa3d-dad6c806bc48.webp) | Gaian | Creature — Hippo | 5 | 3/5 | uncommon |
-| [The Whispering Jackal](print/saffron/fb45bc0a-4e4c-41fb-bc7e-05fd315bb0eb.webp) | Gaian | Creature — Jackal | 3 | 2/2 | uncommon |
+| [The Serpopard Twins](print/saffron/0ea450fa-e72d-49d5-9ec0-149406c890b4.webp) | Gaian | Creature — Serpopard | 3 | 2/2 | uncommon |
+| [The Sun-Roller](print/saffron/22ab669e-b0af-4f27-912f-a14528492a9a.webp) | Gaian | Creature — Scarab | 2 | 1/2 | uncommon |
+| [The Vulture Mother](print/saffron/90ee575c-f335-40b1-8d27-19c39c1cafd7.webp) | Gaian | Creature — Bird | 3 | 2/2 | uncommon |
+| [The Watchful Hippo](print/saffron/04eace0e-da60-42e2-aa3d-dad6c806bc48.webp) | Gaian | Creature — Hippo | 4 | 3/3 | uncommon |
+| [The Whispering Jackal](print/saffron/fb45bc0a-4e4c-41fb-bc7e-05fd315bb0eb.webp) | Gaian | Creature — Jackal | 2 | 1/2 | uncommon |
 | [Harvest of Saffron](print/saffron/4cb9b91f-b681-4697-8072-197f295feb32.webp) | Gaian | Spell | 2 | — | uncommon |
 | [The Rhythm of the River](print/saffron/afd8e7f1-03db-4c21-9b81-92282b98df37.webp) | Gaian | Spell — Legendary Effect | 2 | — | common |
 | [The Rite of the Rich Mud](print/saffron/ba3df83f-0d7a-411b-918a-c41b4d145344.webp) | Gaian | Spell — Legendary Effect | 5 | — | rare |
@@ -86,17 +86,17 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Pearl Quay](print/saffron/59dddad4-7e11-4efe-9354-be93bcbfb2ed.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [The Reed Town of the Bends](print/saffron/0f3ca6cf-2edd-4f88-91a8-4dfd698cc301.webp) | House of Nobles | City | — | wall 6 | uncommon |
 | [The White Lighthouse](print/saffron/54b5a376-0935-4704-aee7-6d87354f960e.webp) | House of Nobles | City | — | wall 7 | uncommon |
-| [Ford Serpent](print/saffron/44713b95-ec3b-42cf-8178-acbb300f176c.webp) | House of Nobles | Creature — River Serpent | 5 | 4/5 | uncommon |
-| [The Corsair of the Cataract](print/saffron/0dbd9b92-5468-4e3e-9fba-01e09490d274.webp) | House of Nobles | Creature — Human | 4 | 2/3 | uncommon |
-| [The Crowned Crocodile](print/saffron/5089f955-679f-44a4-9b40-f5c33889944e.webp) | House of Nobles | Creature — Crocodile | 6 | 4/6 | rare |
+| [Ford Serpent](print/saffron/44713b95-ec3b-42cf-8178-acbb300f176c.webp) | House of Nobles | Creature — River Serpent | 4 | 3/3 | uncommon |
+| [The Corsair of the Cataract](print/saffron/0dbd9b92-5468-4e3e-9fba-01e09490d274.webp) | House of Nobles | Creature — Human | 3 | 2/2 | uncommon |
+| [The Crowned Crocodile](print/saffron/5089f955-679f-44a4-9b40-f5c33889944e.webp) | House of Nobles | Creature — Crocodile | 5 | 3/4 | rare |
 | [The Diver of the Fords](print/saffron/2636e121-9d53-441f-93c7-9ce6d9491deb.webp) | House of Nobles | Creature — Human | 2 | 1/3 | common |
-| [The Dolphin Escort of the Noble Fleet](print/saffron/c1d0e708-649e-484d-9d72-68f697f2df4f.webp) | House of Nobles | Creature — Dolphin | 3 | 2/3 | uncommon |
+| [The Dolphin Escort of the Noble Fleet](print/saffron/c1d0e708-649e-484d-9d72-68f697f2df4f.webp) | House of Nobles | Creature — Dolphin | 2 | 2/2 | uncommon |
 | [The Eel of the Fords](print/saffron/b2d1a4dd-92b9-4cd8-88a8-6361ec82cb29.webp) | House of Nobles | Creature — River Eel | 3 | 1/4 | common |
 | [The Pearl Ledger](print/saffron/03f67e65-218b-4112-8fc2-09e86105c242.webp) | House of Nobles | Creature — Human | 3 | 1/3 | uncommon |
 | [The Relic Hunter](print/saffron/63d19867-4bc7-40da-8544-a4fc7cbeeb65.webp) | House of Nobles | Creature — Human | 2 | 1/2 | uncommon |
-| [The Scribe of Sunken Glyphs](print/saffron/c33e136c-7e50-488d-81aa-51e0e75d8f9c.webp) | House of Nobles | Creature — Human | 5 | 1/3 | uncommon |
+| [The Scribe of Sunken Glyphs](print/saffron/c33e136c-7e50-488d-81aa-51e0e75d8f9c.webp) | House of Nobles | Creature — Human | 4 | 1/2 | uncommon |
 | [The Serpent of the Silver Bank](print/saffron/2be3f78f-6519-4a9b-8d39-2301a61d2e4e.webp) | House of Nobles | Creature — River Serpent | 1 | 1/1 | uncommon |
-| [The Star Scribe](print/saffron/33d836e4-23f5-4922-941f-9f9aeec9fd48.webp) | House of Nobles | Creature — Human | 4 | 2/2 | rare |
+| [The Star Scribe](print/saffron/33d836e4-23f5-4922-941f-9f9aeec9fd48.webp) | House of Nobles | Creature — Human | 3 | 1/2 | rare |
 | [The Trader of the Two Harbours](print/saffron/1fcceb1f-e18d-46b8-988c-1b79155528db.webp) | House of Nobles | Creature — Human | 3 | 2/3 | uncommon |
 | [Ka Replica](print/saffron/8032a94a-2d70-453b-8b11-97909852eb39.webp) | House of Nobles | Spell | 4 | — | uncommon |
 | [River's Turn](print/saffron/ccc8eb12-7425-430a-8e43-2c9a81e42557.webp) | House of Nobles | Spell | 2 | — | common |
@@ -111,20 +111,20 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Labyrinth of the Twelve Gates](print/saffron/9d4d687a-6131-4705-8414-919e92fce891.webp) | Dark Legion | City | — | wall 7 | uncommon |
 | [The Silent Court](print/saffron/f3d74b3f-72a1-4981-96f4-3e0ea05f7801.webp) | Dark Legion | City | — | wall 6 | uncommon |
 | [The Answering Servant](print/saffron/e6fcd862-c5e1-4ed1-b5b2-940c644430ff.webp) | Dark Legion | Creature — Ushabti | 2 | 1/3 | common |
-| [The Ba-Bird of the West](print/saffron/f7f49a77-542a-49cd-86bb-c7dbcc4d139a.webp) | Dark Legion | Creature — Bird | 3 | 1/2 | uncommon |
-| [The Bringer of the Dusk](print/saffron/0699bf78-698a-4df4-8152-c35a7d027538.webp) | Dark Legion | Creature — Pharaoh | 5 | 4/5 | rare |
+| [The Ba-Bird of the West](print/saffron/f7f49a77-542a-49cd-86bb-c7dbcc4d139a.webp) | Dark Legion | Creature — Bird | 2 | 1/1 | uncommon |
+| [The Bringer of the Dusk](print/saffron/0699bf78-698a-4df4-8152-c35a7d027538.webp) | Dark Legion | Creature — Pharaoh | 4 | 3/3 | rare |
 | [The Canopic Appraiser](print/saffron/9c1c3df4-571d-42c3-96f2-3fd17bb27ad3.webp) | Dark Legion | Creature — Human | 3 | 2/2 | common |
 | [The Counting Servant](print/saffron/3b71fec8-a298-4d49-bbf8-608bc91bc685.webp) | Dark Legion | Creature — Ushabti | 3 | 1/3 | uncommon |
 | [The Court's Deputy](print/saffron/4f9458a9-b252-4e69-806f-035e641cbb4d.webp) | Dark Legion | Creature — Human | 3 | 1/3 | uncommon |
-| [The Devourer of Hearts](print/saffron/d1b807fa-6e3c-4d2d-9d5e-9a00f885aa5b.webp) | Dark Legion | Creature — Devourer | 5 | 4/4 | rare |
+| [The Devourer of Hearts](print/saffron/d1b807fa-6e3c-4d2d-9d5e-9a00f885aa5b.webp) | Dark Legion | Creature — Devourer | 4 | 3/3 | rare |
 | [The Gatekeeper of the Duat](print/saffron/91d7e3a4-0fd0-4d4b-8938-8119f8a3405a.webp) | Dark Legion | Creature — Spirit | 4 | 2/4 | uncommon |
 | [The Golden Serpent](print/saffron/27de51dd-8209-40a4-83d8-619e7c2b90bc.webp) | Dark Legion | Creature — Serpent | 1 | 1/1 | rare |
 | [The Jackal of the Buried Vault](print/saffron/9dcf0381-b805-4395-8bb5-c996c9e5d2cb.webp) | Dark Legion | Creature — Jackal | 3 | 1/4 | uncommon |
-| [The Tomb's Retinue](print/saffron/edbfc0a3-50e3-4e1b-a08f-58adcbdf0b42.webp) | Dark Legion | Creature — Ushabti | 4 | 2/4 | uncommon |
-| [The Ushabti of the Long Service](print/saffron/0977e240-9b73-40ae-b823-a605cdcc3ccd.webp) | Dark Legion | Creature — Ushabti | 6 | 3/5 | rare |
-| [The Warden of the Four Jars](print/saffron/7672211c-e60c-4191-9578-b7deef1b1046.webp) | Dark Legion | Creature — Ushabti | 5 | 3/6 | uncommon |
-| [The Whispering Legion](print/saffron/0eacee41-9528-40ac-84b2-b87c6d9cc4e8.webp) | Dark Legion | Creature — Shadow Soldier | 5 | 3/3 | uncommon |
-| [The Wrapping Bearer](print/saffron/af2d05a8-046a-403f-b1d3-85810ab6ce05.webp) | Dark Legion | Creature — Human | 3 | 2/3 | common |
+| [The Tomb's Retinue](print/saffron/edbfc0a3-50e3-4e1b-a08f-58adcbdf0b42.webp) | Dark Legion | Creature — Ushabti | 3 | 2/3 | uncommon |
+| [The Ushabti of the Long Service](print/saffron/0977e240-9b73-40ae-b823-a605cdcc3ccd.webp) | Dark Legion | Creature — Ushabti | 5 | 3/4 | rare |
+| [The Warden of the Four Jars](print/saffron/7672211c-e60c-4191-9578-b7deef1b1046.webp) | Dark Legion | Creature — Ushabti | 4 | 3/3 | uncommon |
+| [The Whispering Legion](print/saffron/0eacee41-9528-40ac-84b2-b87c6d9cc4e8.webp) | Dark Legion | Creature — Shadow Soldier | 4 | 2/3 | uncommon |
+| [The Wrapping Bearer](print/saffron/af2d05a8-046a-403f-b1d3-85810ab6ce05.webp) | Dark Legion | Creature — Human | 2 | 2/2 | common |
 | [Ushabti Sentinel](print/saffron/d1c01539-8af8-456e-9dbf-c0a230ab53aa.webp) | Dark Legion | Creature — Ushabti | 2 | 1/2 | common |
 | [Breath of Ammit](print/saffron/9f92fbc6-9700-44f3-957a-cd89b5a703a6.webp) | Dark Legion | Spell | 3 | — | uncommon |
 | [Canopic Ward](print/saffron/e95a43db-f250-4846-96fe-046c8dc8269e.webp) | Dark Legion | Spell | 2 | — | uncommon |

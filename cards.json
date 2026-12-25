@@ -29,10 +29,10 @@
     "subTypes": [
       "Bird"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "2",
     "ruleText": "Flying, ranged.",
     "flavorText": "The sun rises on a wing. Everyone downriver agrees not to discuss it.",
@@ -85,10 +85,10 @@
     "subTypes": [
       "Crocodile"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
     "ruleText": "Overrun.",
     "flavorText": "Holy in one town, hungry in every town.",
@@ -105,11 +105,11 @@
     "subTypes": [
       "Crocodile"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "4",
-    "defense": "4",
+    "attack": "3",
+    "defense": "3",
     "ruleText": "Overrun.\nWounded: Put a +1/+1 counter on me.",
     "flavorText": "The circle of lamps is not a trap. It is an invitation.",
     "artist": "",
@@ -143,10 +143,10 @@
     "subTypes": [
       "Human"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "2",
     "ruleText": "Charge.",
     "flavorText": "The horses eat better than the infantry. Everyone knows. Nobody says.",
@@ -271,11 +271,11 @@
     "subTypes": [
       "Soldier"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "common",
     "loyalty": 1,
     "attack": "1",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Arrival: Deal 2 damage to the enemy castle.",
     "flavorText": "He has one oath and one door, in that order. The door is yours.",
     "artist": "",
@@ -349,10 +349,10 @@
     "subTypes": [
       "Human"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Ranged.",
     "flavorText": "They shoot on the gallop. Accuracy is for sieges.",
@@ -464,11 +464,11 @@
       "River",
       "Serpent"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "4",
-    "defense": "5",
+    "attack": "3",
+    "defense": "3",
     "ruleText": "Focussed strike.",
     "flavorText": "The ford is named for what it takes.",
     "artist": "",
@@ -594,11 +594,11 @@
     "subTypes": [
       "Pharaoh"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "4",
-    "defense": "4",
+    "attack": "3",
+    "defense": "3",
     "ruleText": "Flying.\nAfterlife.\nArrival: Your host gets +1/+1 today.",
     "flavorText": "He does not raise the sun. He hovers where it rises, and the court writes down that he did.",
     "artist": "",
@@ -652,10 +652,10 @@
     "subTypes": [
       "Bird"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
     "ruleText": "Flying.\nFallen: Put a 1/1 Bird token onto your board.",
     "flavorText": "He is his own father. The family resemblance is exact.",
@@ -672,11 +672,11 @@
     "subTypes": [
       "Serpopard"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Arrival: Put a token copy of me onto your board.",
     "flavorText": "They hunt in single file. The file has two ends and no middle.",
     "artist": "",
@@ -710,11 +710,11 @@
     "subTypes": [
       "Pharaoh"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "4",
-    "defense": "5",
+    "attack": "3",
+    "defense": "3",
     "ruleText": "Afterlife.\nArrival: The enemy castle's bonus is disabled today.",
     "flavorText": "The last light is lowered by hand, one step at a time.",
     "artist": "",
@@ -784,11 +784,11 @@
     "subTypes": [
       "Sphinx"
     ],
-    "cost": 6,
+    "cost": 5,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "5",
-    "defense": "6",
+    "attack": "3",
+    "defense": "4",
     "ruleText": "Fatigue.",
     "flavorText": "Between its paws the day begins and the day ends. It has never once been asked to choose.",
     "artist": "",
@@ -804,10 +804,10 @@
     "subTypes": [
       "Idol"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "4",
     "ruleText": "Bodyguard.",
     "flavorText": "She does not guard the gate. She is the gate, and she is closed.",
@@ -824,11 +824,11 @@
     "subTypes": [
       "Devourer"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "4",
-    "defense": "4",
+    "attack": "3",
+    "defense": "3",
     "ruleText": "Breach: Deal 2 damage to the enemy castle.",
     "flavorText": "She waits beside the scales. She has never once had to wait long.",
     "artist": "",
@@ -864,11 +864,11 @@
     "subTypes": [
       "Bird"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "1",
-    "defense": "2",
+    "defense": "1",
     "ruleText": "Flying.\nOnce: Return target fallen creature to the board.",
     "flavorText": "It knows the way into the west, and, for a few, the way back.",
     "artist": "",
@@ -902,10 +902,10 @@
     "subTypes": [
       "Champion"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
     "ruleText": "Dual attack.\nAfterlife.",
     "flavorText": "She wears the day king's crown into his own desert. Neither court has dared ask for it back.",
@@ -922,11 +922,11 @@
     "subTypes": [
       "Crocodile"
     ],
-    "cost": 6,
+    "cost": 5,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "4",
-    "defense": "6",
+    "attack": "3",
+    "defense": "4",
     "ruleText": "Afterlife.\nFatigue.\nWounded: Put a +1/+1 counter on me.",
     "flavorText": "The river towns say he IS the flood. He has done nothing to discourage them.",
     "artist": "",
@@ -942,10 +942,10 @@
     "subTypes": [
       "Human"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Arrival: Neutralise the next spell your opponent casts.",
     "flavorText": "Everything you are about to cast was written down last night. He has the papyrus to prove it.",
@@ -962,11 +962,11 @@
     "subTypes": [
       "Hippo"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "6",
+    "defense": "3",
     "ruleText": "Tide.",
     "flavorText": "All week the river rises, and all week it eats.",
     "artist": "",
@@ -1020,11 +1020,11 @@
     "subTypes": [
       "Human"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "3",
-    "defense": "4",
+    "attack": "2",
+    "defense": "3",
     "ruleText": "Charge.\nPlunder.",
     "flavorText": "Their swords are the oldest iron in the desert. So are they.",
     "artist": "",
@@ -1138,11 +1138,11 @@
     "subTypes": [
       "Ushabti"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Servant.\nArrival: Put a 1/1 Ushabti token onto your board.",
     "flavorText": "Nobody serves alone in the Duat. There is a roster.",
     "artist": "",
@@ -1362,10 +1362,10 @@
     "subTypes": [
       "Lion"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "common",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Wounded: I gain overrun today.",
     "flavorText": "The pools are hers by custom. The custom is written in scars.",
@@ -1402,11 +1402,11 @@
     "subTypes": [
       "Human"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "common",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Fallen: Put a 1/1 Shade token onto your board.",
     "flavorText": "She wraps the honoured dead. What she wraps does not always stay wrapped.",
     "artist": "",
@@ -1462,11 +1462,11 @@
     "subTypes": [
       "Ox"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "common",
     "loyalty": 1,
     "attack": "1",
-    "defense": "5",
+    "defense": "3",
     "ruleText": "Tide.",
     "flavorText": "The river writes the field in silt. The ox reads it slowly, all week.",
     "artist": "",
@@ -1541,11 +1541,11 @@
     "subTypes": [
       "Human"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Plunder.",
     "flavorText": "The cataract takes the boats whole. He takes only what they carried. Division of labour.",
     "artist": "",
@@ -1561,11 +1561,11 @@
     "subTypes": [
       "Camel"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Plunder.",
     "flavorText": "It drinks once a week and robs daily. The economics are not close.",
     "artist": "",
@@ -1639,11 +1639,11 @@
     "subTypes": [
       "Ushabti"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "3",
-    "defense": "6",
+    "defense": "3",
     "ruleText": "Servant.",
     "flavorText": "Each jar holds what a man could not spare. The warden has never been asked to lend one back.",
     "artist": "",
@@ -1659,11 +1659,11 @@
     "subTypes": [
       "Human"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "rare",
     "loyalty": 1,
     "attack": "2",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Tide.",
     "flavorText": "Each dawn he measures the river, and each dawn it is higher. His is the only office that grows.",
     "artist": "",
@@ -1679,11 +1679,11 @@
     "subTypes": [
       "Chariot"
     ],
-    "cost": 6,
+    "cost": 5,
     "rarity": "rare",
     "loyalty": 1,
     "attack": "3",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Dual attack.\nPlunder.",
     "flavorText": "It arrives like a verdict and stays like a tax.",
     "artist": "",
@@ -1717,11 +1717,11 @@
     "subTypes": [
       "Elephant"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "3",
-    "defense": "5",
+    "defense": "3",
     "ruleText": "Tide.",
     "flavorText": "The river grew it. Nobody asked the reeds.",
     "artist": "",
@@ -1794,11 +1794,11 @@
     "subTypes": [
       "Ushabti"
     ],
-    "cost": 6,
+    "cost": 5,
     "rarity": "rare",
     "loyalty": 1,
     "attack": "3",
-    "defense": "5",
+    "defense": "4",
     "ruleText": "Afterlife.\nServant.",
     "flavorText": "Its service outlasts its clay. That is what the clay is for.",
     "artist": "",
@@ -1890,11 +1890,11 @@
     "subTypes": [
       "Human"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Arrival: Your city gives 1 more mana each day.",
     "flavorText": "He counts what the works will spend before the works spend it.",
     "artist": "",
@@ -2104,11 +2104,11 @@
     "subTypes": [
       "Scarab"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "1",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Arrival: Put a +1/+1 counter on me.",
     "flavorText": "The sun is rolled, not raised. It arrives already rolling, and the labour shows.",
     "artist": "",
@@ -2124,11 +2124,11 @@
     "subTypes": [
       "Bird"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "1",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Ranged.",
     "flavorText": "The scroll has never opened. What is written inside is why spells aim elsewhere.",
     "artist": "",
@@ -2144,10 +2144,10 @@
     "subTypes": [
       "Jackal"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Infiltrate.\nBreach: Put a +1/+1 counter on me.",
     "flavorText": "It walks where the walls end and the stories begin. Every haul makes it bolder.",
@@ -2164,11 +2164,11 @@
     "subTypes": [
       "Cow"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "5",
+    "defense": "3",
     "ruleText": "Wounded: Put a +1/+1 counter on me.",
     "flavorText": "Lotus garlands, golden horns, and a patience that has outlasted every wolf of the wastes.",
     "artist": "",
@@ -2184,11 +2184,11 @@
     "subTypes": [
       "Bird"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Flying.\nArrival: Your host gets +1/+0 today.",
     "flavorText": "It flies ahead of the sun's boat, crying the day awake. The host marches brighter where it passes.",
     "artist": "",
@@ -2204,11 +2204,11 @@
     "subTypes": [
       "Scorpion"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Bodyguard.\nWounded: I gain deadly today.",
     "flavorText": "The archway it guards fell down years ago. The warden did not. Nothing has walked through since.",
     "artist": "",
@@ -2224,11 +2224,11 @@
     "subTypes": [
       "Bird"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Flying.\nServant.",
     "flavorText": "Whatever comes for the chick finds her first. Everything, in the end, comes for the chick.",
     "artist": "",
@@ -2244,11 +2244,11 @@
     "subTypes": [
       "Hippo"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "3",
-    "defense": "5",
+    "defense": "3",
     "ruleText": "Sanctuary.",
     "flavorText": "The egret calls the alarms from her back. Between them the marsh has no blind side.",
     "artist": "",
@@ -2303,11 +2303,11 @@
     "subTypes": [
       "Human"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Once: Target creature hits the castle now.",
     "flavorText": "The stance is older than the walls. He teaches it the way the walls were taught.",
     "artist": "",
@@ -2341,11 +2341,11 @@
     "subTypes": [
       "Bird"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "1",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Once: Draw one random card from your faction's pool.",
     "flavorText": "The wreath is for seniority. It has out-perched four head librarians.",
     "artist": "",
@@ -2417,11 +2417,11 @@
     "subTypes": [
       "Dolphin"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Arrival: Put a 1/1 Dolphin token onto your board.",
     "flavorText": "The fleet sails when the dolphins leap. The dolphins have never once been wrong.",
     "artist": "",
@@ -2458,10 +2458,10 @@
       "Shadow",
       "Soldier"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
     "ruleText": "Swarm.",
     "flavorText": "They whisper the roster in their sleep. Every night it is longer.",
@@ -2516,11 +2516,11 @@
     "subTypes": [
       "Human"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "1",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Once: Cast the last spell you cast this week again, for free.",
     "flavorText": "The temple drowned; the glyphs kept dry. He reads the river its own rules.",
     "artist": "",
