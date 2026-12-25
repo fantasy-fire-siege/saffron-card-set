@@ -14,7 +14,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Keeper of the Seal](print/saffron/630158c2-db00-4a52-8dcc-1bebf444dbb4.webp) | The Empire | Creature — Human | 1 | 1/1 | common |
 | [The Nilometer Keeper](print/saffron/34faf9dd-112d-47de-96d5-cf00c47ac8dd.webp) | The Empire | Creature — Human | 3 | 2/3 | rare |
 | [The Overseer of the Works](print/saffron/0dee61b7-42ad-4657-98ea-6c74702d4777.webp) | The Empire | Creature — Human | 2 | 2/2 | uncommon |
-| [The Owl of the Great Library](print/saffron/3f98299d-dbb1-45ae-8f01-3d959149f5df.webp) | The Empire | Creature — Bird | 2 | 1/2 | uncommon |
+| [The Owl of the Great Library](print/saffron/3f98299d-dbb1-45ae-8f01-3d959149f5df.webp) | The Empire | Creature — Bird | 2 | 1/2 | rare |
 | [The Papyrus Clerk](print/saffron/a9e6ef49-f490-4039-a5cf-3aa5c8ba0662.webp) | The Empire | Creature — Human | 2 | 1/2 | common |
 | [The Pharaoh Ascendant](print/saffron/458728ce-3bcf-48a4-894f-9434275178a3.webp) | The Empire | Creature — Pharaoh | 4 | 3/3 | rare |
 | [The Scribe of the Great House](print/saffron/359901c8-f4f7-4505-8709-fd85f6580486.webp) | The Empire | Creature — Human | 2 | 1/2 | common |
@@ -93,7 +93,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Dolphin Escort of the Noble Fleet](print/saffron/c1d0e708-649e-484d-9d72-68f697f2df4f.webp) | House of Nobles | Creature — Dolphin | 2 | 2/2 | uncommon |
 | [The Eel of the Fords](print/saffron/b2d1a4dd-92b9-4cd8-88a8-6361ec82cb29.webp) | House of Nobles | Creature — River Eel | 3 | 1/4 | common |
 | [The Pearl Ledger](print/saffron/03f67e65-218b-4112-8fc2-09e86105c242.webp) | House of Nobles | Creature — Human | 3 | 1/3 | uncommon |
-| [The Relic Hunter](print/saffron/63d19867-4bc7-40da-8544-a4fc7cbeeb65.webp) | House of Nobles | Creature — Human | 2 | 1/2 | uncommon |
+| [The Relic Hunter](print/saffron/63d19867-4bc7-40da-8544-a4fc7cbeeb65.webp) | House of Nobles | Creature — Human | 2 | 1/2 | rare |
 | [The Scribe of Sunken Glyphs](print/saffron/c33e136c-7e50-488d-81aa-51e0e75d8f9c.webp) | House of Nobles | Creature — Human | 4 | 1/2 | uncommon |
 | [The Serpent of the Silver Bank](print/saffron/2be3f78f-6519-4a9b-8d39-2301a61d2e4e.webp) | House of Nobles | Creature — River Serpent | 1 | 1/1 | uncommon |
 | [The Star Scribe](print/saffron/33d836e4-23f5-4922-941f-9f9aeec9fd48.webp) | House of Nobles | Creature — Human | 3 | 1/2 | rare |
@@ -155,6 +155,6 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Sistrum of the Two Banks](print/saffron/fe280850-85e5-4a12-ab4a-56b696fb555a.webp) | Neutral | Relic | 3 | — | uncommon |
 | [The Sleeping Sphinx](print/saffron/5a4499e0-2005-4d7c-a016-a5afb5653122.webp) | Neutral | Relic | 3 | — | uncommon |
 | [The Standard of the Dawn](print/saffron/fe6e39af-c5c4-457a-a50e-ea6dea1e80df.webp) | Neutral | Relic | 4 | — | uncommon |
-| [The Tomb Delver's Lantern](print/saffron/3d6a95f0-1570-440b-910c-c6e7a9f07fbf.webp) | Neutral | Relic | 2 | — | common |
+| [The Tomb Delver's Lantern](print/saffron/3d6a95f0-1570-440b-910c-c6e7a9f07fbf.webp) | Neutral | Relic | 2 | — | rare |
 | [The Victor's Wreath](print/saffron/38a176a9-5bf6-46b1-97ad-7cf904e322e1.webp) | Neutral | Relic | 4 | — | uncommon |
 | [The War Chest of the Two Lands](print/saffron/ee2de31d-e922-4317-9343-af1699cb8934.webp) | Neutral | Relic | 2 | — | uncommon |
