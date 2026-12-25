@@ -11,8 +11,8 @@ plain copying — docs/SET-REPOS.md).
 
 | | |
 | --- | --- |
-| <a href="docs/saffron.pdf"><img src="docs/pages/saffron-1.jpg" alt="Saffron: the cover — all 152 cards, print-ready" width="420"></a> | **[The PDF](docs/saffron.pdf)** — every card, twelve to a page, print-ready. Every page is also a picture in [`docs/pages/`](docs/pages). |
-| <img src="docs/pages/saffron-2.jpg" width="255"> <img src="docs/pages/saffron-3.jpg" width="255"> <img src="docs/pages/saffron-4.jpg" width="255"> | The first grids — every card in set order. Find one by name in [CARDS.md](CARDS.md). |
+| <a href="docs/saffron.pdf"><img src="docs/pages/saffron-1.jpg?v=2" alt="Saffron: the cover — all 152 cards, print-ready" width="420"></a> | **[The PDF](docs/saffron.pdf)** — every card, twelve to a page, print-ready. Every page is also a picture in [`docs/pages/`](docs/pages). |
+| <img src="docs/pages/saffron-2.jpg?v=2" width="255"> <img src="docs/pages/saffron-3.jpg?v=2" width="255"> <img src="docs/pages/saffron-4.jpg?v=2" width="255"> | The first grids — every card in set order. Find one by name in [CARDS.md](CARDS.md). |
 
 ## Make a card
 
