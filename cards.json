@@ -2342,7 +2342,7 @@
       "Bird"
     ],
     "cost": 2,
-    "rarity": "uncommon",
+    "rarity": "rare",
     "loyalty": 1,
     "attack": "1",
     "defense": "2",
@@ -2497,7 +2497,7 @@
       "Human"
     ],
     "cost": 2,
-    "rarity": "uncommon",
+    "rarity": "rare",
     "loyalty": 1,
     "attack": "1",
     "defense": "2",
@@ -2611,7 +2611,7 @@
     "subType": "",
     "subTypes": [],
     "cost": 2,
-    "rarity": "common",
+    "rarity": "rare",
     "loyalty": 0,
     "attack": null,
     "defense": null,
