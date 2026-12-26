@@ -85,12 +85,12 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Night Market](print/saffron/b0767f8b-8b6f-47cd-9571-3de4a1e0147e.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [The Pearl Quay](print/saffron/59dddad4-7e11-4efe-9354-be93bcbfb2ed.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [The Reed Town of the Bends](print/saffron/0f3ca6cf-2edd-4f88-91a8-4dfd698cc301.webp) | House of Nobles | City | — | wall 6 | uncommon |
-| [The White Lighthouse](print/saffron/54b5a376-0935-4704-aee7-6d87354f960e.webp) | House of Nobles | City | — | wall 7 | uncommon |
+| [The White Lighthouse](print/saffron/54b5a376-0935-4704-aee7-6d87354f960e.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [Ford Serpent](print/saffron/44713b95-ec3b-42cf-8178-acbb300f176c.webp) | House of Nobles | Creature — River Serpent | 4 | 3/3 | uncommon |
 | [The Corsair of the Cataract](print/saffron/0dbd9b92-5468-4e3e-9fba-01e09490d274.webp) | House of Nobles | Creature — Human | 3 | 2/2 | uncommon |
 | [The Crowned Crocodile](print/saffron/5089f955-679f-44a4-9b40-f5c33889944e.webp) | House of Nobles | Creature — Crocodile | 5 | 3/4 | rare |
 | [The Diver of the Fords](print/saffron/2636e121-9d53-441f-93c7-9ce6d9491deb.webp) | House of Nobles | Creature — Human | 2 | 1/3 | common |
-| [The Dolphin Escort of the Noble Fleet](print/saffron/c1d0e708-649e-484d-9d72-68f697f2df4f.webp) | House of Nobles | Creature — Dolphin | 2 | 2/2 | uncommon |
+| [The Dolphin Escort of the Noble Fleet](print/saffron/c1d0e708-649e-484d-9d72-68f697f2df4f.webp) | House of Nobles | Creature — Dolphin | 2 | 1/2 | uncommon |
 | [The Eel of the Fords](print/saffron/b2d1a4dd-92b9-4cd8-88a8-6361ec82cb29.webp) | House of Nobles | Creature — River Eel | 3 | 1/4 | common |
 | [The Pearl Ledger](print/saffron/03f67e65-218b-4112-8fc2-09e86105c242.webp) | House of Nobles | Creature — Human | 3 | 1/3 | uncommon |
 | [The Relic Hunter](print/saffron/63d19867-4bc7-40da-8544-a4fc7cbeeb65.webp) | House of Nobles | Creature — Human | 2 | 1/2 | rare |
