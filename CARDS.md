@@ -98,14 +98,14 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Serpent of the Silver Bank](print/saffron/2be3f78f-6519-4a9b-8d39-2301a61d2e4e.webp) | House of Nobles | Creature — River Serpent | 1 | 1/1 | uncommon |
 | [The Star Scribe](print/saffron/33d836e4-23f5-4922-941f-9f9aeec9fd48.webp) | House of Nobles | Creature — Human | 3 | 1/2 | rare |
 | [The Trader of the Two Harbours](print/saffron/1fcceb1f-e18d-46b8-988c-1b79155528db.webp) | House of Nobles | Creature — Human | 3 | 2/3 | uncommon |
+| [Denied by the Scribes](print/saffron/f9c29a2d-be62-41e4-bcb1-8361c9224394.webp) | House of Nobles | Spell — Legendary Effect | 2 | — | uncommon |
 | [Ka Replica](print/saffron/8032a94a-2d70-453b-8b11-97909852eb39.webp) | House of Nobles | Spell | 4 | — | uncommon |
 | [River's Turn](print/saffron/ccc8eb12-7425-430a-8e43-2c9a81e42557.webp) | House of Nobles | Spell | 2 | — | common |
 | [The Still Water](print/saffron/40110e33-3eae-4003-a813-99624e31c33b.webp) | House of Nobles | Spell | 2 | — | common |
-| [Denied by the Scribes](print/saffron/f9c29a2d-be62-41e4-bcb1-8361c9224394.webp) | House of Nobles | Event | 2 | — | uncommon |
+| [The Unspoken Name](print/saffron/e9eb5c83-069d-4a3a-a598-e479b0534872.webp) | House of Nobles | Spell — Legendary Effect | 2 | — | uncommon |
+| [Written in Water](print/saffron/5963ad45-01f5-420a-a448-53a2e53d74f5.webp) | House of Nobles | Spell — Legendary Effect | 3 | — | uncommon |
 | [The Ferryman's Toll](print/saffron/d1b02978-694f-46c6-a93c-1a7c51b4ac62.webp) | House of Nobles | Event | 3 | — | uncommon |
 | [The Lotus Barge](print/saffron/8228f30e-2898-441b-8c64-8313ac41c8eb.webp) | House of Nobles | Event | 3 | — | uncommon |
-| [The Unspoken Name](print/saffron/e9eb5c83-069d-4a3a-a598-e479b0534872.webp) | House of Nobles | Event | 2 | — | uncommon |
-| [Written in Water](print/saffron/5963ad45-01f5-420a-a448-53a2e53d74f5.webp) | House of Nobles | Event | 3 | — | uncommon |
 | [The River's Push](print/saffron/21217e54-1243-4703-907c-78e4b4180e84.webp) | House of Nobles | Enchantment | 2 | — | common |
 | [The Excavation at the Dry Basin](print/saffron/2e64fa20-68c7-4c23-81db-aee7fa99c6af.webp) | Dark Legion | City | — | wall 6 | uncommon |
 | [The Labyrinth of the Twelve Gates](print/saffron/9d4d687a-6131-4705-8414-919e92fce891.webp) | Dark Legion | City | — | wall 7 | uncommon |
