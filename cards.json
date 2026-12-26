@@ -4,7 +4,7 @@
     "name": "The Scribe of the Great House",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -24,7 +24,7 @@
     "name": "Falcon of the Morning",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Bird",
+    "typeLine": "Creature \u2014 Bird",
     "subType": "Bird",
     "subTypes": [
       "Bird"
@@ -80,7 +80,7 @@
     "name": "Nilotic Crocodile",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Crocodile",
+    "typeLine": "Creature \u2014 Crocodile",
     "subType": "Crocodile",
     "subTypes": [
       "Crocodile"
@@ -100,7 +100,7 @@
     "name": "Crocodile of the Fire Ring",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Crocodile",
+    "typeLine": "Creature \u2014 Crocodile",
     "subType": "Crocodile",
     "subTypes": [
       "Crocodile"
@@ -138,7 +138,7 @@
     "name": "Chariot Vanguard",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -266,7 +266,7 @@
     "name": "Doorsworn Guard",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Soldier",
+    "typeLine": "Creature \u2014 Soldier",
     "subType": "Soldier",
     "subTypes": [
       "Soldier"
@@ -286,7 +286,7 @@
     "name": "Keeper of the Seal",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -324,7 +324,7 @@
     "name": "Dune Raider",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -344,7 +344,7 @@
     "name": "Bow Rider",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -400,7 +400,7 @@
     "name": "Ibis Flock",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Bird",
+    "typeLine": "Creature \u2014 Bird",
     "subType": "Bird",
     "subTypes": [
       "Bird"
@@ -420,7 +420,7 @@
     "name": "Caravan Master",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -458,7 +458,7 @@
     "name": "Ford Serpent",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — River Serpent",
+    "typeLine": "Creature \u2014 River Serpent",
     "subType": "River Serpent",
     "subTypes": [
       "River",
@@ -515,7 +515,7 @@
     "name": "Ushabti Sentinel",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ushabti",
+    "typeLine": "Creature \u2014 Ushabti",
     "subType": "Ushabti",
     "subTypes": [
       "Ushabti"
@@ -589,7 +589,7 @@
     "name": "The Pharaoh Ascendant",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Pharaoh",
+    "typeLine": "Creature \u2014 Pharaoh",
     "subType": "Pharaoh",
     "subTypes": [
       "Pharaoh"
@@ -609,7 +609,7 @@
     "name": "The Star-Priest of Iunu",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -647,7 +647,7 @@
     "name": "The Dawn Heron",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Bird",
+    "typeLine": "Creature \u2014 Bird",
     "subType": "Bird",
     "subTypes": [
       "Bird"
@@ -667,7 +667,7 @@
     "name": "The Serpopard Twins",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Serpopard",
+    "typeLine": "Creature \u2014 Serpopard",
     "subType": "Serpopard",
     "subTypes": [
       "Serpopard"
@@ -705,7 +705,7 @@
     "name": "The Bringer of the Dusk",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Pharaoh",
+    "typeLine": "Creature \u2014 Pharaoh",
     "subType": "Pharaoh",
     "subTypes": [
       "Pharaoh"
@@ -779,7 +779,7 @@
     "name": "The Sphinx of the Twin Horizons",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Sphinx",
+    "typeLine": "Creature \u2014 Sphinx",
     "subType": "Sphinx",
     "subTypes": [
       "Sphinx"
@@ -799,7 +799,7 @@
     "name": "The Serpent Gate",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Idol",
+    "typeLine": "Creature \u2014 Idol",
     "subType": "Idol",
     "subTypes": [
       "Idol"
@@ -819,7 +819,7 @@
     "name": "The Devourer of Hearts",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Devourer",
+    "typeLine": "Creature \u2014 Devourer",
     "subType": "Devourer",
     "subTypes": [
       "Devourer"
@@ -839,7 +839,7 @@
     "name": "The Golden Serpent",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Serpent",
+    "typeLine": "Creature \u2014 Serpent",
     "subType": "Serpent",
     "subTypes": [
       "Serpent"
@@ -850,7 +850,7 @@
     "attack": "1",
     "defense": "1",
     "ruleText": "Indestructible.\nFatigue.",
-    "flavorText": "The spears of light fall every night. By morning it is still there — it has never been in a hurry.",
+    "flavorText": "The spears of light fall every night. By morning it is still there \u2014 it has never been in a hurry.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -859,7 +859,7 @@
     "name": "The Ba-Bird of the West",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Bird",
+    "typeLine": "Creature \u2014 Bird",
     "subType": "Bird",
     "subTypes": [
       "Bird"
@@ -897,7 +897,7 @@
     "name": "Champion of the Desert",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Champion",
+    "typeLine": "Creature \u2014 Champion",
     "subType": "Champion",
     "subTypes": [
       "Champion"
@@ -917,7 +917,7 @@
     "name": "The Crowned Crocodile",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Crocodile",
+    "typeLine": "Creature \u2014 Crocodile",
     "subType": "Crocodile",
     "subTypes": [
       "Crocodile"
@@ -937,7 +937,7 @@
     "name": "The Star Scribe",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -947,7 +947,7 @@
     "loyalty": 1,
     "attack": "1",
     "defense": "2",
-    "ruleText": "Arrival: Neutralise 3 noncreature.",
+    "ruleText": "Arrival: Neutralise a noncreature with cost 3 or less.",
     "flavorText": "Everything you are about to cast was written down last night. He has the papyrus to prove it.",
     "artist": "",
     "artworkLicensor": ""
@@ -957,7 +957,7 @@
     "name": "The River Horse",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Hippo",
+    "typeLine": "Creature \u2014 Hippo",
     "subType": "Hippo",
     "subTypes": [
       "Hippo"
@@ -995,7 +995,7 @@
     "name": "The Dune Wolf",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Jackal",
+    "typeLine": "Creature \u2014 Jackal",
     "subType": "Jackal",
     "subTypes": [
       "Jackal"
@@ -1015,7 +1015,7 @@
     "name": "The Veterans of the Dunes",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1053,7 +1053,7 @@
     "name": "The Decree of Masons",
     "faction": "empire",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -1073,7 +1073,7 @@
     "name": "The Decree of Granaries",
     "faction": "empire",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -1093,7 +1093,7 @@
     "name": "The Decree of Conscription",
     "faction": "empire",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -1113,7 +1113,7 @@
     "name": "The Answering Servant",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ushabti",
+    "typeLine": "Creature \u2014 Ushabti",
     "subType": "Ushabti",
     "subTypes": [
       "Ushabti"
@@ -1133,7 +1133,7 @@
     "name": "The Tomb's Retinue",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ushabti",
+    "typeLine": "Creature \u2014 Ushabti",
     "subType": "Ushabti",
     "subTypes": [
       "Ushabti"
@@ -1180,7 +1180,7 @@
     "attack": null,
     "defense": null,
     "ruleText": "Enchanted creature gets +2/+2.\nEnchanted creature has flying.",
-    "flavorText": "The morning's promise — more of you, higher, by dusk.",
+    "flavorText": "The morning's promise \u2014 more of you, higher, by dusk.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -1261,7 +1261,7 @@
     "name": "The Khopesh",
     "faction": "none",
     "type": "Relic",
-    "typeLine": "Relic — Equipment",
+    "typeLine": "Relic \u2014 Equipment",
     "subType": "Equipment",
     "subTypes": [
       "Equipment"
@@ -1281,7 +1281,7 @@
     "name": "The Crook of the Shepherd King",
     "faction": "none",
     "type": "Relic",
-    "typeLine": "Relic — Equipment",
+    "typeLine": "Relic \u2014 Equipment",
     "subType": "Equipment",
     "subTypes": [
       "Equipment"
@@ -1337,7 +1337,7 @@
     "name": "The Diver of the Fords",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1357,7 +1357,7 @@
     "name": "The Pool Lion",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Lion",
+    "typeLine": "Creature \u2014 Lion",
     "subType": "Lion",
     "subTypes": [
       "Lion"
@@ -1377,7 +1377,7 @@
     "name": "The Fire Carrier",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1397,7 +1397,7 @@
     "name": "The Wrapping Bearer",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1417,7 +1417,7 @@
     "name": "The Papyrus Clerk",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1437,7 +1437,7 @@
     "name": "The Frog of the Inundation",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Frog",
+    "typeLine": "Creature \u2014 Frog",
     "subType": "Frog",
     "subTypes": [
       "Frog"
@@ -1457,7 +1457,7 @@
     "name": "The Ox of the Black Land",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Ox",
+    "typeLine": "Creature \u2014 Ox",
     "subType": "Ox",
     "subTypes": [
       "Ox"
@@ -1477,7 +1477,7 @@
     "name": "The Rite of the Rich Mud",
     "faction": "gaian",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -1497,7 +1497,7 @@
     "name": "The Eel of the Fords",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — River Eel",
+    "typeLine": "Creature \u2014 River Eel",
     "subType": "River Eel",
     "subTypes": [
       "River",
@@ -1536,7 +1536,7 @@
     "name": "The Corsair of the Cataract",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1556,7 +1556,7 @@
     "name": "The Camel Raider",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Camel",
+    "typeLine": "Creature \u2014 Camel",
     "subType": "Camel",
     "subTypes": [
       "Camel"
@@ -1576,7 +1576,7 @@
     "name": "The Scout of the Salt Pass",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1614,7 +1614,7 @@
     "name": "The Court's Deputy",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1634,7 +1634,7 @@
     "name": "The Warden of the Four Jars",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ushabti",
+    "typeLine": "Creature \u2014 Ushabti",
     "subType": "Ushabti",
     "subTypes": [
       "Ushabti"
@@ -1654,7 +1654,7 @@
     "name": "The Nilometer Keeper",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1674,7 +1674,7 @@
     "name": "The Scythed Chariot",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Chariot",
+    "typeLine": "Creature \u2014 Chariot",
     "subType": "Chariot",
     "subTypes": [
       "Chariot"
@@ -1712,7 +1712,7 @@
     "name": "The Elephant of the Reeds",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Elephant",
+    "typeLine": "Creature \u2014 Elephant",
     "subType": "Elephant",
     "subTypes": [
       "Elephant"
@@ -1750,7 +1750,7 @@
     "name": "The Serpent of the Silver Bank",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — River Serpent",
+    "typeLine": "Creature \u2014 River Serpent",
     "subType": "River Serpent",
     "subTypes": [
       "River",
@@ -1789,7 +1789,7 @@
     "name": "The Ushabti of the Long Service",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ushabti",
+    "typeLine": "Creature \u2014 Ushabti",
     "subType": "Ushabti",
     "subTypes": [
       "Ushabti"
@@ -1827,7 +1827,7 @@
     "name": "The Vizier of the Two Lands",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1865,7 +1865,7 @@
     "name": "The Decree of the Two Granaries",
     "faction": "empire",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -1885,7 +1885,7 @@
     "name": "The Overseer of the Works",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1905,7 +1905,7 @@
     "name": "The Rhythm of the River",
     "faction": "gaian",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -1925,7 +1925,7 @@
     "name": "The Keeper of the Flood Stores",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1945,7 +1945,7 @@
     "name": "The Pearl Ledger",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -1983,7 +1983,7 @@
     "name": "The Raider's Tithe",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -2021,7 +2021,7 @@
     "name": "The Counting Servant",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Ushabti",
+    "typeLine": "Creature \u2014 Ushabti",
     "subType": "Ushabti",
     "subTypes": [
       "Ushabti"
@@ -2059,7 +2059,7 @@
     "name": "The Coin Nomad",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -2079,7 +2079,7 @@
     "name": "The Gazelle of the Oasis Gate",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Gazelle",
+    "typeLine": "Creature \u2014 Gazelle",
     "subType": "Gazelle",
     "subTypes": [
       "Gazelle"
@@ -2099,7 +2099,7 @@
     "name": "The Sun-Roller",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Scarab",
+    "typeLine": "Creature \u2014 Scarab",
     "subType": "Scarab",
     "subTypes": [
       "Scarab"
@@ -2119,7 +2119,7 @@
     "name": "The Ibis of the Closed Scroll",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Bird",
+    "typeLine": "Creature \u2014 Bird",
     "subType": "Bird",
     "subTypes": [
       "Bird"
@@ -2139,7 +2139,7 @@
     "name": "The Whispering Jackal",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Jackal",
+    "typeLine": "Creature \u2014 Jackal",
     "subType": "Jackal",
     "subTypes": [
       "Jackal"
@@ -2159,7 +2159,7 @@
     "name": "The Garlanded Heifer",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Cow",
+    "typeLine": "Creature \u2014 Cow",
     "subType": "Cow",
     "subTypes": [
       "Cow"
@@ -2179,7 +2179,7 @@
     "name": "The Barque Falcon",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Bird",
+    "typeLine": "Creature \u2014 Bird",
     "subType": "Bird",
     "subTypes": [
       "Bird"
@@ -2199,7 +2199,7 @@
     "name": "The Scorpion of the Red Wastes",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Scorpion",
+    "typeLine": "Creature \u2014 Scorpion",
     "subType": "Scorpion",
     "subTypes": [
       "Scorpion"
@@ -2219,7 +2219,7 @@
     "name": "The Vulture Mother",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Bird",
+    "typeLine": "Creature \u2014 Bird",
     "subType": "Bird",
     "subTypes": [
       "Bird"
@@ -2239,7 +2239,7 @@
     "name": "The Watchful Hippo",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — Hippo",
+    "typeLine": "Creature \u2014 Hippo",
     "subType": "Hippo",
     "subTypes": [
       "Hippo"
@@ -2259,7 +2259,7 @@
     "name": "The Serpent of the Glowing Deep",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature — River Serpent",
+    "typeLine": "Creature \u2014 River Serpent",
     "subType": "River Serpent",
     "subTypes": [
       "River",
@@ -2298,7 +2298,7 @@
     "name": "The Drillmaster of the Red Banner",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -2336,7 +2336,7 @@
     "name": "The Owl of the Great Library",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature — Bird",
+    "typeLine": "Creature \u2014 Bird",
     "subType": "Bird",
     "subTypes": [
       "Bird"
@@ -2374,7 +2374,7 @@
     "name": "The Trader of the Two Harbours",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -2412,7 +2412,7 @@
     "name": "The Dolphin Escort of the Noble Fleet",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Dolphin",
+    "typeLine": "Creature \u2014 Dolphin",
     "subType": "Dolphin",
     "subTypes": [
       "Dolphin"
@@ -2432,7 +2432,7 @@
     "name": "The Gatekeeper of the Duat",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Spirit",
+    "typeLine": "Creature \u2014 Spirit",
     "subType": "Spirit",
     "subTypes": [
       "Spirit"
@@ -2452,7 +2452,7 @@
     "name": "The Whispering Legion",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Shadow Soldier",
+    "typeLine": "Creature \u2014 Shadow Soldier",
     "subType": "Shadow Soldier",
     "subTypes": [
       "Shadow",
@@ -2491,7 +2491,7 @@
     "name": "The Relic Hunter",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -2511,7 +2511,7 @@
     "name": "The Scribe of Sunken Glyphs",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -2549,7 +2549,7 @@
     "name": "The Jackal of the Buried Vault",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Jackal",
+    "typeLine": "Creature \u2014 Jackal",
     "subType": "Jackal",
     "subTypes": [
       "Jackal"
@@ -2569,7 +2569,7 @@
     "name": "The Canopic Appraiser",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature — Human",
+    "typeLine": "Creature \u2014 Human",
     "subType": "Human",
     "subTypes": [
       "Human"
@@ -2751,7 +2751,7 @@
     "name": "The Unspoken Name",
     "faction": "houseOfNobles",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -2761,7 +2761,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Neutralise 2 creature.",
+    "ruleText": "Neutralise a creature with cost 2 or less.",
     "flavorText": "The cartouche stays blank. What is never named is never summoned.",
     "artist": "",
     "artworkLicensor": ""
@@ -2771,7 +2771,7 @@
     "name": "Denied by the Scribes",
     "faction": "houseOfNobles",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -2781,7 +2781,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Neutralise 2 noncreature.",
+    "ruleText": "Neutralise a noncreature with cost 2 or less.",
     "flavorText": "The scribes have refused stronger seals than this one, in nicer handwriting.",
     "artist": "",
     "artworkLicensor": ""
@@ -2791,7 +2791,7 @@
     "name": "Written in Water",
     "faction": "houseOfNobles",
     "type": "Spell",
-    "typeLine": "Spell — Legendary Effect",
+    "typeLine": "Spell \u2014 Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -2801,7 +2801,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Neutralise 3.",
+    "ruleText": "Neutralise a card with cost 3 or less.",
     "flavorText": "Written in water, read by the river, closed before it dried.",
     "artist": "",
     "artworkLicensor": ""
