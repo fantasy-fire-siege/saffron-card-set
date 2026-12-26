@@ -2751,11 +2751,9 @@
     "name": "The Unspoken Name",
     "faction": "houseOfNobles",
     "type": "Spell",
-    "typeLine": "Spell \u2014 Legendary Effect",
-    "subType": "Legendary Effect",
-    "subTypes": [
-      "Legendary Effect"
-    ],
+    "typeLine": "Spell",
+    "subType": "Magic",
+    "subTypes": [],
     "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
@@ -2771,11 +2769,9 @@
     "name": "Denied by the Scribes",
     "faction": "houseOfNobles",
     "type": "Spell",
-    "typeLine": "Spell \u2014 Legendary Effect",
-    "subType": "Legendary Effect",
-    "subTypes": [
-      "Legendary Effect"
-    ],
+    "typeLine": "Spell",
+    "subType": "Magic",
+    "subTypes": [],
     "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
@@ -2791,11 +2787,9 @@
     "name": "Written in Water",
     "faction": "houseOfNobles",
     "type": "Spell",
-    "typeLine": "Spell \u2014 Legendary Effect",
-    "subType": "Legendary Effect",
-    "subTypes": [
-      "Legendary Effect"
-    ],
+    "typeLine": "Spell",
+    "subType": "Magic",
+    "subTypes": [],
     "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
