@@ -8,7 +8,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "check": "card-pipeline check --game game.ts",
+    "check": "card-pipeline check --game game.ts --set",
     "render": "card-pipeline render --game game.ts",
     "design": "card-pipeline design --game game.ts",
     "press": "card-pipeline press --game game.ts"
