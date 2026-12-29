@@ -1,6 +1,6 @@
 # Saffron — every push: the set through the gate, then the faces re-printed
-# and published as a preview (docs/SET-REPOS.md). A stale print or a
-# card script issue fails the build.
+# (the preview ships as committed files — docs/SET-REPOS.md). A stale print
+# or a card script issue fails the build.
 name: ci
 on:
   push:
@@ -9,8 +9,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 jobs:
   check-and-render:
     runs-on: ubuntu-latest
@@ -27,17 +25,3 @@ jobs:
         run: npm run render
       - name: no stale prints
         run: git diff --exit-code -- print/ || (echo '::error::print/ is out of date — run npm run render and commit'; exit 1)
-      - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main'
-        with:
-          path: print
-  deploy:
-    if: github.ref == 'refs/heads/main'
-    needs: check-and-render
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
