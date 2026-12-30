@@ -1,6 +1,6 @@
 # Every card of Saffron
 
-152 cards, in faction and type order. The name links the card's printed
+155 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -17,6 +17,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Owl of the Great Library](print/saffron/3f98299d-dbb1-45ae-8f01-3d959149f5df.webp) | The Empire | Creature — Bird | 2 | 1/2 | rare |
 | [The Papyrus Clerk](print/saffron/a9e6ef49-f490-4039-a5cf-3aa5c8ba0662.webp) | The Empire | Creature — Human | 2 | 1/2 | common |
 | [The Pharaoh Ascendant](print/saffron/458728ce-3bcf-48a4-894f-9434275178a3.webp) | The Empire | Creature — Pharaoh | 4 | 3/3 | rare |
+| [The Pharaoh Ascendant](print/saffron/e597f4cf-852d-44c7-8790-ba949fada9ce.webp) | The Empire | Creature — Pharaoh | 4 | 3/3 | rare |
 | [The Scribe of the Great House](print/saffron/359901c8-f4f7-4505-8709-fd85f6580486.webp) | The Empire | Creature — Human | 2 | 1/2 | common |
 | [The Serpent Gate](print/saffron/3f5534a8-8566-4469-a064-2f79d02c6014.webp) | The Empire | Creature — Idol | 3 | 2/4 | uncommon |
 | [The Sphinx of the Twin Horizons](print/saffron/16cb0bdb-3ab0-4b46-99b6-a2afb220ed07.webp) | The Empire | Creature — Sphinx | 5 | 3/4 | rare |
@@ -113,6 +114,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Answering Servant](print/saffron/e6fcd862-c5e1-4ed1-b5b2-940c644430ff.webp) | Dark Legion | Creature — Ushabti | 2 | 1/3 | common |
 | [The Ba-Bird of the West](print/saffron/f7f49a77-542a-49cd-86bb-c7dbcc4d139a.webp) | Dark Legion | Creature — Bird | 2 | 1/1 | uncommon |
 | [The Bringer of the Dusk](print/saffron/0699bf78-698a-4df4-8152-c35a7d027538.webp) | Dark Legion | Creature — Pharaoh | 4 | 3/3 | rare |
+| [The Bringer of the Dusk](print/saffron/0a7736ea-d0a6-4e62-a1a1-42642ab27025.webp) | Dark Legion | Creature — Pharaoh | 4 | 3/3 | rare |
 | [The Canopic Appraiser](print/saffron/9c1c3df4-571d-42c3-96f2-3fd17bb27ad3.webp) | Dark Legion | Creature — Human | 3 | 2/2 | common |
 | [The Counting Servant](print/saffron/3b71fec8-a298-4d49-bbf8-608bc91bc685.webp) | Dark Legion | Creature — Ushabti | 3 | 1/3 | uncommon |
 | [The Court's Deputy](print/saffron/4f9458a9-b252-4e69-806f-035e641cbb4d.webp) | Dark Legion | Creature — Human | 3 | 1/3 | uncommon |
@@ -151,6 +153,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Obsidian Eye](print/saffron/74d2804b-f060-4957-90ed-524ca0c36a4f.webp) | Neutral | Relic | 2 | — | uncommon |
 | [The Obsidian Sarcophagus](print/saffron/d90b446f-9948-4b7f-af61-df03b1d64a63.webp) | Neutral | Relic | 2 | — | common |
 | [The Sapphire Scarab Cache](print/saffron/c94dbcfc-aeca-44a7-b8e9-a61b95564b5d.webp) | Neutral | Relic | 1 | — | rare |
+| [The Sapphire Scarab Cache](print/saffron/c0e6b39b-9c8c-46fe-9fca-1e2e414cd4b7.webp) | Neutral | Relic | 1 | — | rare |
 | [The Scarab of Khepri](print/saffron/b409f584-a247-4a21-afc3-c68ab08d01f9.webp) | Neutral | Relic | 3 | — | uncommon |
 | [The Sistrum of the Two Banks](print/saffron/fe280850-85e5-4a12-ab4a-56b696fb555a.webp) | Neutral | Relic | 3 | — | uncommon |
 | [The Sleeping Sphinx](print/saffron/5a4499e0-2005-4d7c-a016-a5afb5653122.webp) | Neutral | Relic | 3 | — | uncommon |

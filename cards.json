@@ -2907,5 +2907,81 @@
     "flavorText": "Bread at noon, embers at dusk. The siege taught the kilns new work.",
     "artist": "",
     "artworkLicensor": ""
+  },
+  {
+    "guid": "e597f4cf-852d-44c7-8790-ba949fada9ce",
+    "name": "The Pharaoh Ascendant",
+    "faction": "empire",
+    "type": "Creature",
+    "typeLine": "Creature \u2014 Pharaoh",
+    "subType": "Pharaoh",
+    "subTypes": [
+      "Pharaoh"
+    ],
+    "cost": 4,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Flying.\nAfterlife.\nArrival: Your host gets +1/+1 today.",
+    "flavorText": "He does not raise the sun. He hovers where it rises, and the court writes down that he did.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "458728ce-3bcf-48a4-894f-9434275178a3",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "0a7736ea-d0a6-4e62-a1a1-42642ab27025",
+    "name": "The Bringer of the Dusk",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature \u2014 Pharaoh",
+    "subType": "Pharaoh",
+    "subTypes": [
+      "Pharaoh"
+    ],
+    "cost": 4,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "3",
+    "ruleText": "Afterlife.\nArrival: The enemy castle's bonus is disabled today.",
+    "flavorText": "The last light is lowered by hand, one step at a time.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "0699bf78-698a-4df4-8152-c35a7d027538",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "c0e6b39b-9c8c-46fe-9fca-1e2e414cd4b7",
+    "name": "The Sapphire Scarab Cache",
+    "faction": "none",
+    "type": "Relic",
+    "typeLine": "Relic",
+    "subType": "",
+    "subTypes": [],
+    "cost": 1,
+    "rarity": "rare",
+    "loyalty": 0,
+    "attack": null,
+    "defense": null,
+    "ruleText": "Sacrifice another creature: Gain 2 mana of the battlefield's faction today.",
+    "flavorText": "The cobras are part of the price. The scarabs are the change.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "c94dbcfc-aeca-44a7-b8e9-a61b95564b5d",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
   }
 ]

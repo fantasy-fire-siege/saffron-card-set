@@ -62,7 +62,10 @@ const numeric = (v: string | number | null): number | null =>
   typeof v === 'number' ? v : /^\d+$/.test(v ?? '') ? Number(v) : null;
 
 /** A card as `cards.json` carries it (the set repository IS the data's
- *  home — `design --apply` writes back into this file). */
+ *  home — `design --apply` writes back into this file). The special-version
+ *  fields are optional (docs/feat/special-versions.md in the game
+ *  repository): a variant of another card of this set, its print
+ *  treatment, how it is obtained, its publishing tags. */
 interface SetCard {
   guid: string;
   name: string;
@@ -80,6 +83,10 @@ interface SetCard {
   flavorText: string;
   artist: string;
   artworkLicensor: string;
+  variantOf?: string;
+  treatment?: 'full-art';
+  obtainability?: 'booster';
+  tags?: string[];
 }
 
 const CARDS: SetCard[] = JSON.parse(readFileSync(resolve(assets, 'cards.json'), 'utf8'));
@@ -280,9 +287,13 @@ export default defineGame({
   face(card): FaceParts {
     // every card prints its set's name beside its faction's
     const mark = { name: SET.name };
-    if (card.type === 'City') return { mark, tag: 'CITY', badges: [{ label: 'WALL', value: String(card.defense ?? '–') }] };
+    // a special version wears its treatment — the anime specials print
+    // full-art (docs/feat/special-versions.md in the game repository)
+    const style = cardByGuid.get(card.id)?.treatment === 'full-art' ? 'full-art' : undefined;
+    if (card.type === 'City') return { mark, style, tag: 'CITY', badges: [{ label: 'WALL', value: String(card.defense ?? '–') }] };
     return {
       mark,
+      style,
       gem: card.cost == null ? '' : String(card.cost),
       badges:
         card.type === 'Creature'
