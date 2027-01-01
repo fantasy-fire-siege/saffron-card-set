@@ -1,6 +1,6 @@
 # Every card of Saffron
 
-155 cards, in faction and type order. The name links the card's printed
+158 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -85,8 +85,10 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Shade of the Sycamore](print/saffron/d0d25820-cf8f-4418-bbfd-0266f440f2d9.webp) | Gaian | Enchantment | 2 | — | common |
 | [The Night Market](print/saffron/b0767f8b-8b6f-47cd-9571-3de4a1e0147e.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [The Pearl Quay](print/saffron/59dddad4-7e11-4efe-9354-be93bcbfb2ed.webp) | House of Nobles | City | — | wall 5 | uncommon |
+| [The Pearl Quay](print/saffron/e3e5f352-cff2-4f7b-9d7d-6a1a042f54b2.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [The Reed Town of the Bends](print/saffron/0f3ca6cf-2edd-4f88-91a8-4dfd698cc301.webp) | House of Nobles | City | — | wall 6 | uncommon |
 | [The White Lighthouse](print/saffron/54b5a376-0935-4704-aee7-6d87354f960e.webp) | House of Nobles | City | — | wall 5 | uncommon |
+| [The White Lighthouse](print/saffron/a7ace4f5-f7b5-4fb3-bf9a-27724ff95884.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [Ford Serpent](print/saffron/44713b95-ec3b-42cf-8178-acbb300f176c.webp) | House of Nobles | Creature — River Serpent | 4 | 3/3 | uncommon |
 | [The Corsair of the Cataract](print/saffron/0dbd9b92-5468-4e3e-9fba-01e09490d274.webp) | House of Nobles | Creature — Human | 3 | 2/2 | uncommon |
 | [The Crowned Crocodile](print/saffron/5089f955-679f-44a4-9b40-f5c33889944e.webp) | House of Nobles | Creature — Crocodile | 5 | 3/4 | rare |
@@ -109,6 +111,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Lotus Barge](print/saffron/8228f30e-2898-441b-8c64-8313ac41c8eb.webp) | House of Nobles | Event | 3 | — | uncommon |
 | [The River's Push](print/saffron/21217e54-1243-4703-907c-78e4b4180e84.webp) | House of Nobles | Enchantment | 2 | — | common |
 | [The Excavation at the Dry Basin](print/saffron/2e64fa20-68c7-4c23-81db-aee7fa99c6af.webp) | Dark Legion | City | — | wall 6 | uncommon |
+| [The Excavation at the Dry Basin](print/saffron/f595491e-0bab-494d-9045-f2b7add07a69.webp) | Dark Legion | City | — | wall 6 | uncommon |
 | [The Labyrinth of the Twelve Gates](print/saffron/9d4d687a-6131-4705-8414-919e92fce891.webp) | Dark Legion | City | — | wall 7 | uncommon |
 | [The Silent Court](print/saffron/f3d74b3f-72a1-4981-96f4-3e0ea05f7801.webp) | Dark Legion | City | — | wall 6 | uncommon |
 | [The Answering Servant](print/saffron/e6fcd862-c5e1-4ed1-b5b2-940c644430ff.webp) | Dark Legion | Creature — Ushabti | 2 | 1/3 | common |
