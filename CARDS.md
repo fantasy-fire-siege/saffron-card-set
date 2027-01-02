@@ -1,14 +1,17 @@
 # Every card of Saffron
 
-158 cards, in faction and type order. The name links the card's printed
+174 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
 | Card | Faction | Type | Cost | Body | Rarity |
 |---|---|---|---|---|---|
 | [The Great Pylon of the Rising Sun](print/saffron/a11569e7-b564-4d3e-9292-ef80a2c6a893.webp) | The Empire | City | — | wall 6 | uncommon |
+| [The Great Pylon of the Rising Sun](print/saffron/c8e38041-1e85-434b-ae67-95acc680e4a8.webp) | The Empire | City | — | wall 6 | uncommon |
 | [The Pharaoh's Needle](print/saffron/5ea72a1e-7b38-4835-8360-87c0d25f75eb.webp) | The Empire | City | — | wall 6 | uncommon |
+| [The Pharaoh's Needle](print/saffron/9892afdc-48d3-4e36-9f2e-d53c1f4cc3a2.webp) | The Empire | City | — | wall 6 | uncommon |
 | [The Seat of the Vizier](print/saffron/c90d0128-c2ea-4bd8-952e-22027254a353.webp) | The Empire | City | — | wall 6 | uncommon |
+| [The Seat of the Vizier](print/saffron/361eb692-8758-46e2-8e81-261ed544d1c3.webp) | The Empire | City | — | wall 6 | uncommon |
 | [Doorsworn Guard](print/saffron/9bba46d9-6bda-4dc7-a5c0-613a496dcb63.webp) | The Empire | Creature — Soldier | 2 | 1/2 | common |
 | [Falcon of the Morning](print/saffron/1366a050-7ae4-43af-8e5b-734f5172f239.webp) | The Empire | Creature — Bird | 3 | 2/2 | uncommon |
 | [Keeper of the Seal](print/saffron/630158c2-db00-4a52-8dcc-1bebf444dbb4.webp) | The Empire | Creature — Human | 1 | 1/1 | common |
@@ -18,6 +21,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Papyrus Clerk](print/saffron/a9e6ef49-f490-4039-a5cf-3aa5c8ba0662.webp) | The Empire | Creature — Human | 2 | 1/2 | common |
 | [The Pharaoh Ascendant](print/saffron/458728ce-3bcf-48a4-894f-9434275178a3.webp) | The Empire | Creature — Pharaoh | 4 | 3/3 | rare |
 | [The Pharaoh Ascendant](print/saffron/e597f4cf-852d-44c7-8790-ba949fada9ce.webp) | The Empire | Creature — Pharaoh | 4 | 3/3 | rare |
+| [The Pharaoh Ascendant](print/saffron/75cc9575-1524-47c4-85cb-f453b3ab1f8e.webp) | The Empire | Creature — Pharaoh | 4 | 3/3 | rare |
 | [The Scribe of the Great House](print/saffron/359901c8-f4f7-4505-8709-fd85f6580486.webp) | The Empire | Creature — Human | 2 | 1/2 | common |
 | [The Serpent Gate](print/saffron/3f5534a8-8566-4469-a064-2f79d02c6014.webp) | The Empire | Creature — Idol | 3 | 2/4 | uncommon |
 | [The Sphinx of the Twin Horizons](print/saffron/16cb0bdb-3ab0-4b46-99b6-a2afb220ed07.webp) | The Empire | Creature — Sphinx | 5 | 3/4 | rare |
@@ -32,6 +36,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [Weighed and Wanting](print/saffron/013cfb7e-8125-4d06-94b0-1a30db6a1428.webp) | The Empire | Event | 3 | — | uncommon |
 | [The Ankh of the Morning](print/saffron/8c4e1437-2899-4903-9f08-dc5d19800f9f.webp) | The Empire | Enchantment | 3 | — | uncommon |
 | [The Moving Camp](print/saffron/b7f4a6a8-5e3a-48ca-b109-c80b28dc6918.webp) | Red Banner | City | — | wall 5 | uncommon |
+| [The Moving Camp](print/saffron/1483b17f-e370-4f0f-8998-fcb1b8a54023.webp) | Red Banner | City | — | wall 5 | uncommon |
 | [Bow Rider](print/saffron/cc1ef4b8-eacd-46a5-b8e6-cca72ceab12b.webp) | Red Banner | Creature — Human | 2 | 1/2 | uncommon |
 | [Champion of the Desert](print/saffron/f0357718-0074-480d-b4ed-8015bc1a10b6.webp) | Red Banner | Creature — Champion | 3 | 2/3 | rare |
 | [Chariot Vanguard](print/saffron/9a1aa19f-f95e-4920-8cec-3439d6b6705c.webp) | Red Banner | Creature — Human | 2 | 2/2 | uncommon |
@@ -53,7 +58,9 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Horn of the Red Camp](print/saffron/09dc889c-90e7-4153-830b-9f1f30027066.webp) | Red Banner | Event | 5 | — | uncommon |
 | [The Red Brand](print/saffron/62419bb4-c032-4409-bb2d-c4681880fafc.webp) | Red Banner | Enchantment | 3 | — | uncommon |
 | [Flood Registers](print/saffron/6cf79beb-1433-4f0e-9b8e-d2946a334d28.webp) | Gaian | City | — | wall 5 | uncommon |
+| [Flood Registers](print/saffron/798fe8e2-b78f-47ae-be2c-a9b861e61b80.webp) | Gaian | City | — | wall 5 | uncommon |
 | [The Oasis of the Salt Road](print/saffron/d4a543e0-d954-40aa-ae46-152817c00069.webp) | Gaian | City | — | wall 5 | uncommon |
+| [The Oasis of the Salt Road](print/saffron/517daf83-04ed-4be9-bf44-cabaff5743df.webp) | Gaian | City | — | wall 5 | uncommon |
 | [Caravan Master](print/saffron/69e4c2d6-9a98-48d6-b691-1c36e7830cb3.webp) | Gaian | Creature — Human | 3 | 2/3 | uncommon |
 | [Crocodile of the Fire Ring](print/saffron/8aea766c-8eb4-42eb-8f88-26094cf00373.webp) | Gaian | Creature — Crocodile | 4 | 3/3 | uncommon |
 | [Ibis Flock](print/saffron/335e0f78-b56f-4629-bbb7-6533fbd30b27.webp) | Gaian | Creature — Bird | 1 | 1/1 | common |
@@ -84,11 +91,15 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Sickle Moon](print/saffron/85a08417-bed9-4e16-8f50-88eb8cf8f37a.webp) | Gaian | Event | 3 | — | common |
 | [The Shade of the Sycamore](print/saffron/d0d25820-cf8f-4418-bbfd-0266f440f2d9.webp) | Gaian | Enchantment | 2 | — | common |
 | [The Night Market](print/saffron/b0767f8b-8b6f-47cd-9571-3de4a1e0147e.webp) | House of Nobles | City | — | wall 5 | uncommon |
+| [The Night Market](print/saffron/43a8ee37-0dec-44a8-a5b8-47991a37c807.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [The Pearl Quay](print/saffron/59dddad4-7e11-4efe-9354-be93bcbfb2ed.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [The Pearl Quay](print/saffron/e3e5f352-cff2-4f7b-9d7d-6a1a042f54b2.webp) | House of Nobles | City | — | wall 5 | uncommon |
+| [The Pearl Quay](print/saffron/bd11df35-8174-4ab3-a758-d23d237f9540.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [The Reed Town of the Bends](print/saffron/0f3ca6cf-2edd-4f88-91a8-4dfd698cc301.webp) | House of Nobles | City | — | wall 6 | uncommon |
+| [The Reed Town of the Bends](print/saffron/4435da11-5c58-4cac-9332-497c92bef821.webp) | House of Nobles | City | — | wall 6 | uncommon |
 | [The White Lighthouse](print/saffron/54b5a376-0935-4704-aee7-6d87354f960e.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [The White Lighthouse](print/saffron/a7ace4f5-f7b5-4fb3-bf9a-27724ff95884.webp) | House of Nobles | City | — | wall 5 | uncommon |
+| [The White Lighthouse](print/saffron/a7da543e-ec52-49fd-a2cb-b0c795a14b0a.webp) | House of Nobles | City | — | wall 5 | uncommon |
 | [Ford Serpent](print/saffron/44713b95-ec3b-42cf-8178-acbb300f176c.webp) | House of Nobles | Creature — River Serpent | 4 | 3/3 | uncommon |
 | [The Corsair of the Cataract](print/saffron/0dbd9b92-5468-4e3e-9fba-01e09490d274.webp) | House of Nobles | Creature — Human | 3 | 2/2 | uncommon |
 | [The Crowned Crocodile](print/saffron/5089f955-679f-44a4-9b40-f5c33889944e.webp) | House of Nobles | Creature — Crocodile | 5 | 3/4 | rare |
@@ -112,12 +123,16 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The River's Push](print/saffron/21217e54-1243-4703-907c-78e4b4180e84.webp) | House of Nobles | Enchantment | 2 | — | common |
 | [The Excavation at the Dry Basin](print/saffron/2e64fa20-68c7-4c23-81db-aee7fa99c6af.webp) | Dark Legion | City | — | wall 6 | uncommon |
 | [The Excavation at the Dry Basin](print/saffron/f595491e-0bab-494d-9045-f2b7add07a69.webp) | Dark Legion | City | — | wall 6 | uncommon |
+| [The Excavation at the Dry Basin](print/saffron/46443ea0-1f75-40a3-94df-3ec17875e3fc.webp) | Dark Legion | City | — | wall 6 | uncommon |
 | [The Labyrinth of the Twelve Gates](print/saffron/9d4d687a-6131-4705-8414-919e92fce891.webp) | Dark Legion | City | — | wall 7 | uncommon |
+| [The Labyrinth of the Twelve Gates](print/saffron/1256fb03-dc7a-4e42-8405-4dec9604806a.webp) | Dark Legion | City | — | wall 7 | uncommon |
 | [The Silent Court](print/saffron/f3d74b3f-72a1-4981-96f4-3e0ea05f7801.webp) | Dark Legion | City | — | wall 6 | uncommon |
+| [The Silent Court](print/saffron/9d75ed59-61a1-4561-8a6c-b10754cb9a73.webp) | Dark Legion | City | — | wall 6 | uncommon |
 | [The Answering Servant](print/saffron/e6fcd862-c5e1-4ed1-b5b2-940c644430ff.webp) | Dark Legion | Creature — Ushabti | 2 | 1/3 | common |
 | [The Ba-Bird of the West](print/saffron/f7f49a77-542a-49cd-86bb-c7dbcc4d139a.webp) | Dark Legion | Creature — Bird | 2 | 1/1 | uncommon |
 | [The Bringer of the Dusk](print/saffron/0699bf78-698a-4df4-8152-c35a7d027538.webp) | Dark Legion | Creature — Pharaoh | 4 | 3/3 | rare |
 | [The Bringer of the Dusk](print/saffron/0a7736ea-d0a6-4e62-a1a1-42642ab27025.webp) | Dark Legion | Creature — Pharaoh | 4 | 3/3 | rare |
+| [The Bringer of the Dusk](print/saffron/91f2325b-ab89-44fe-9168-6786ed9c1032.webp) | Dark Legion | Creature — Pharaoh | 4 | 3/3 | rare |
 | [The Canopic Appraiser](print/saffron/9c1c3df4-571d-42c3-96f2-3fd17bb27ad3.webp) | Dark Legion | Creature — Human | 3 | 2/2 | common |
 | [The Counting Servant](print/saffron/3b71fec8-a298-4d49-bbf8-608bc91bc685.webp) | Dark Legion | Creature — Ushabti | 3 | 1/3 | uncommon |
 | [The Court's Deputy](print/saffron/4f9458a9-b252-4e69-806f-035e641cbb4d.webp) | Dark Legion | Creature — Human | 3 | 1/3 | uncommon |
@@ -157,6 +172,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Obsidian Sarcophagus](print/saffron/d90b446f-9948-4b7f-af61-df03b1d64a63.webp) | Neutral | Relic | 2 | — | common |
 | [The Sapphire Scarab Cache](print/saffron/c94dbcfc-aeca-44a7-b8e9-a61b95564b5d.webp) | Neutral | Relic | 1 | — | rare |
 | [The Sapphire Scarab Cache](print/saffron/c0e6b39b-9c8c-46fe-9fca-1e2e414cd4b7.webp) | Neutral | Relic | 1 | — | rare |
+| [The Sapphire Scarab Cache](print/saffron/27931a5c-18d0-424f-9a91-5f36b33d76f5.webp) | Neutral | Relic | 1 | — | rare |
 | [The Scarab of Khepri](print/saffron/b409f584-a247-4a21-afc3-c68ab08d01f9.webp) | Neutral | Relic | 3 | — | uncommon |
 | [The Sistrum of the Two Banks](print/saffron/fe280850-85e5-4a12-ab4a-56b696fb555a.webp) | Neutral | Relic | 3 | — | uncommon |
 | [The Sleeping Sphinx](print/saffron/5a4499e0-2005-4d7c-a016-a5afb5653122.webp) | Neutral | Relic | 3 | — | uncommon |
